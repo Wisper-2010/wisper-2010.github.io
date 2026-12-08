@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.wisper_2010.voxelify",
+        "sha256_cert_fingerprints": ["62:DE:4F:37:D5:70:AF:20:EB:08:AA:52:53:58:5B:C7:DA:AD:B3:3D:2F:A6:49:1B:75:A5:D6:71:4D:15:E4:4D"]
+      }
+    }]
